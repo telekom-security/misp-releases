@@ -22,6 +22,9 @@ _Note 13-01-2025: Noted versions valid only after proper Docker migrations._
 ## Versions evaluation
 |version|released on|change log released on|new|change|fix|other|security|evaluated on|status|
 |-------|-----------|----------------------|---|------|---|-----|--------|------------|------|
+|2.5.53 |23-11-2026 |                      |3  |9     |21 |3    |2       |30-11-2026  |high  |
+|2.5.52 |18-11-2026 |                      |10 |62    |96 |1    |58      |30-11-2026  |high  |
+|2.5.51 |11-11-2026 |                      |0  |4     |0  |0    |0       |30-11-2026  |normal|
 |2.5.50 |09-10-2026 |09-10-2026            |17 |28    |44 |25   |5       |21-10-2026  |high  |
 |2.5.49 |seems skipped | ---               |-- |--    |-- |--   |--      |21-10-2026  |--    |
 |2.5.48 |29-09-2026 |                      |3  |6     |13 |0    |23      |29-09-2026  |high  |
