@@ -7,12 +7,12 @@ Welcome to T-Sec MISP releases page.
 
 |version|approved on|
 |-------|-----------|
-|2.5.50 |22-10-2026 |
+|2.5.53 |08-12-2026 |
 
 ## Latest approved PyMISP version
 |version|approved on|
 |-------|-----------|
-|2.5.34.3 |07-10-2026 |
+|3.0.0  |08-12-2026 |
 
 _Note 06-05-2026: Starting from MISP v2.5.36, the official structured `Changelog.txt` is typically no longer updated. The values in this table are estimates derived from GitHub commit activity and release notes between adjacent patch tags then. Category counts (New, Changes, Fix, Other) reflect commit message prefixes and may not map perfectly to every code change. Security counts are intentionally
 conservative — erring towards over-reporting rather than under-reporting to ensure no security fix goes unnoticed._
@@ -22,6 +22,7 @@ _Note 13-01-2025: Noted versions valid only after proper Docker migrations._
 ## Versions evaluation
 |version|released on|change log released on|new|change|fix|other|security|evaluated on|status|
 |-------|-----------|----------------------|---|------|---|-----|--------|------------|------|
+|2.5.54 |07-12-2026 |                      |3  |34    |45 |0    |49      |08-12-2026  |high  |
 |2.5.53 |23-11-2026 |                      |3  |9     |21 |3    |2       |30-11-2026  |high  |
 |2.5.52 |18-11-2026 |                      |10 |62    |96 |1    |58      |30-11-2026  |high  |
 |2.5.51 |11-11-2026 |                      |0  |4     |0  |0    |0       |30-11-2026  |normal|
